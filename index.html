@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es" class="h-full">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Simplicy AI — Agencia de Integración de IA para Pymes</title>
+<meta name="description" content="Simplicy AI integra Inteligencia Artificial en pymes. Automatización, chatbots y más." />
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+.brand{font-family:"Imprint MT Shadow",serif}
+.process-card{transition:transform .2s,background .2s}
+.process-card:hover{transform:scale(1.05);background:#f0f4ff}
+</style>
+</head>
+<body class="h-full text-gray-900">
+<header class="bg-black text-white">
+<div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+<a href="#" class="flex items-center gap-2">
+<img src="assets/img/Logo_estilizado_en_color_azul_1.png" alt="Logo Simplicy AI" class="h-10 w-10" />
+<span class="text-2xl brand">Simplicy <span class="text-[#3f59ff]">AI</span></span>
+</a>
+<nav class="hidden md:flex gap-6 text-sm">
+<a href="#servicios" class="hover:text-[#3f59ff]">Servicios</a>
+<a href="#proceso" class="hover:text-[#3f59ff]">Proceso</a>
+<a href="#contacto" class="hover:text-[#3f59ff]">Contacto</a>
+</nav>
+<a href="#contacto" class="hidden md:inline-block bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full shadow">Diagnóstico gratuito</a>
+<button id="menu" class="md:hidden">☰</button>
+</div>
+<div id="mobile" class="hidden flex-col md:hidden bg-black text-white p-4 space-y-2">
+<a href="#servicios" class="hover:text-[#3f59ff]">Servicios</a>
+<a href="#proceso" class="hover:text-[#3f59ff]">Proceso</a>
+<a href="#contacto" class="hover:text-[#3f59ff]">Contacto</a>
+</div>
+</header>
+<section class="max-w-6xl mx-auto p-8 grid md:grid-cols-2 gap-8 items-center">
+<div>
+<h1 class="text-4xl font-bold mb-4">Integra <span class="text-[#3f59ff]">IA</span> en tu empresa</h1>
+<p class="mb-6 text-gray-600">Automatizamos procesos y generamos oportunidades con IA.</p>
+<a href="#contacto" class="inline-block bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full shadow">Diagnóstico gratuito</a>
+</div>
+<img src="assets/img/hero-option-2-desktop.svg" alt="Ilustración IA" class="w-full" />
+</section>
+<section id="proceso" class="bg-gray-50 py-16">
+<h2 class="text-center text-3xl font-bold mb-10">Proceso</h2>
+<div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-6 px-4">
+<div class="process-card p-6 text-center rounded-xl border">1. Diagnóstico</div>
+<div class="process-card p-6 text-center rounded-xl border">2. Estrategia</div>
+<div class="process-card p-6 text-center rounded-xl border">3. Implementación</div>
+<div class="process-card p-6 text-center rounded-xl border">4. Optimización</div>
+</div>
+</section>
+<section id="contacto" class="max-w-3xl mx-auto p-8">
+<h2 class="text-3xl font-bold mb-6 text-center">Contacto</h2>
+<form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+<input type="hidden" name="access_key" value="f7d8ee9c-34ad-42bc-a9a3-1af3d0d1dfa0" />
+<div class="grid md:grid-cols-2 gap-4">
+<input class="p-3 border rounded" type="text" name="name" placeholder="Nombre*" required />
+<input class="p-3 border rounded" type="email" name="email" placeholder="Email*" required />
+</div>
+<input class="p-3 border rounded w-full" type="text" name="company" placeholder="Empresa*" required />
+<select name="interes" required class="p-3 border rounded w-full">
+<option value="">¿En qué proceso estás interesado?</option>
+<option>Chatbots y Atención</option>
+<option>Automatización de Backoffice</option>
+<option>Generación de Leads</option>
+<option>Integración CRM/ERP</option>
+<option>Consultoría y Estrategia</option>
+<option>Soporte Continuo</option>
+</select>
+<textarea name="message" rows="4" class="p-3 border rounded w-full" placeholder="Mensaje*" required></textarea>
+<label class="flex items-center gap-2 text-sm"><input type="checkbox" required class="h-4 w-4" /><span>He leído y acepto la <button type="button" data-legal="priv" class="text-[#3f59ff] underline">política de privacidad</button>.</span></label>
+<button class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full shadow w-full">Enviar</button>
+</form>
+</section>
+<footer class="bg-black text-white p-8">
+<div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+<div class="flex items-center gap-2">
+<img src="assets/img/Logo_estilizado_en_color_azul_1.png" alt="Logo Simplicy AI" class="h-10 w-10" />
+<span class="text-2xl brand">Simplicy <span class="text-[#3f59ff]">AI</span></span>
+</div>
+<div class="space-x-4">
+<button data-legal="aviso" class="underline">Aviso Legal</button>
+<button data-legal="priv" class="underline">Privacidad</button>
+<button data-legal="cookies" class="underline">Cookies</button>
+<button data-legal="contrato" class="underline">Contrato</button>
+<button data-legal="consent" class="underline">Consentimiento</button>
+</div>
+<p class="text-sm">© <span id="year"></span> Simplicy AI</p>
+</div>
+</footer>
+<div id="modal" class="fixed inset-0 hidden items-center justify-center bg-black/50 p-4">
+<div class="bg-white p-6 max-w-md rounded shadow space-y-4">
+<h3 id="modal-title" class="text-xl font-bold"></h3>
+<p id="modal-body" class="text-sm"></p>
+<button id="modal-close" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full">Cerrar</button>
+</div>
+</div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('menu').onclick=()=>document.getElementById('mobile').classList.toggle('hidden');
+const legal={aviso:'Responsable: Simplicy AI.',priv:'Tratamos tus datos solo para responder.',cookies:'Usamos solo cookies técnicas.',contrato:'Servicios regulados por contrato.',consent:'Al enviar aceptas el tratamiento de datos.'};
+document.querySelectorAll('[data-legal]').forEach(b=>b.onclick=()=>{document.getElementById('modal-title').textContent=b.textContent;document.getElementById('modal-body').textContent=legal[b.dataset.legal];document.getElementById('modal').classList.remove('hidden')});
+document.getElementById('modal-close').onclick=()=>document.getElementById('modal').classList.add('hidden');
+</script>
+</body>
+</html>
